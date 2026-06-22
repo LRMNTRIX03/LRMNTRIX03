@@ -16,12 +16,12 @@
 
 ### Programming Languages
 <p>
-  <img src="https://skillicons.dev/icons?i=python,javascript,typescript,php" />
+  <img src="https://skillicons.dev/icons?i=python,javascript,typescript,php,java" />
 </p>
 
 ### Frameworks & Libraries
 <p>
-  <img src="https://skillicons.dev/icons?i=flask,express,react,laravel" />
+  <img src="https://skillicons.dev/icons?i=flask,express,react,laravel,spring" />
 </p>
 
 ### Database & Tools
