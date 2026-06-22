@@ -16,7 +16,7 @@
 
 ### Programming Languages
 <p>
-  <img src="https://skillicons.dev/icons?i=python,javascript,typescript,php,java" />
+  <img src="https://skillicons.dev/icons?i=python,typescript,php,java" />
 </p>
 
 ### Frameworks & Libraries
