@@ -34,11 +34,12 @@
 ## Featured Skills
 
 1.Full Stack Web Development  
-2.REST API Development  
-3.Database Design & Management  
-4.Machine Learning & NLP  
-5.System Analysis & Documentation  
-6.Problem Solving & Debugging  
+2.Backend Development
+3.REST API Development  
+4.Database Design & Management  
+5.Machine Learning & NLP  
+6.System Analysis & Documentation  
+7.Problem Solving & Debugging  
 
 ---
 
