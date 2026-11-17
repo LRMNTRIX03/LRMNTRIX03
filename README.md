@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Lutfi Rizaldi Mahida</h1>
-<h3 align="center">Full Stack Developer | AI & Web Enthusiast</h3>
+<h3 align="center">Full Stack Developer | Backend Developer | AI Enthusiast</h3>
 
 <p align="center">
   Passionate in building modern web applications, AI systems, and scalable software solutions.
