@@ -21,7 +21,7 @@
 
 ### Frameworks & Libraries
 <p>
-  <img src="https://skillicons.dev/icons?i=flask,express,react,laravel,spring" />
+  <img src="https://skillicons.dev/icons?i=next,flask,express,react,laravel,spring" />
 </p>
 
 ### Database & Tools
